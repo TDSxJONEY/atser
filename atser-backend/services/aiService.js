@@ -18,7 +18,7 @@ class AiService {
 
     try {
       const response = await openai.chat.completions.create({
-        model: "meta-llama/llama-3-8b-instruct",
+        model: "meta-llama/llama-3.1-8b-instruct", 
         messages: [
           { role: "system", content: "Return ONLY valid JSON. No text outside JSON." },
           { role: "user", content: prompt }
